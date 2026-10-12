@@ -55,4 +55,4 @@ In development. I'm building this project incrementally as I learn Java, adding 
 
 ## Author
 
-A Java learner documenting my progress through practical projects and building my backend journey.
+A Java learner documenting my progress through practical projects and building my backend journey👨🏻‍💻.
